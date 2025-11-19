@@ -1,0 +1,23 @@
+/* Importação da fonte Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* Estilos de Reset e Base */
+body {
+  margin: 0;
+  padding: 0;
+  /* Configuração da fonte global */
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7fa; /* Fundo cinza claro/azul suave para a página */
+}
+
+/* Base Tailwind (geralmente injetado por plugins, mas aqui como referência) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos adicionais para o app */
+.min-h-screen {
+  min-height: 100vh;
+}
